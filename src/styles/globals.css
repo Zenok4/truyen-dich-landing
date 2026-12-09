@@ -9,6 +9,16 @@
 
 :root {
   --brand-gradient: var(--gradient-brand);
+
+  /* Animation keyframes tokens (see DESIGN.md) */
+  --keyframes-fade-in:        fadeIn var(--duration-normal) var(--ease-out);
+  --keyframes-slide-up:       slideUp var(--duration-slow) var(--ease-out);
+  --keyframes-slide-down:     slideDown var(--duration-slow) var(--ease-out);
+  --keyframes-scale-in:       scaleIn var(--duration-normal) var(--ease-spring);
+  --keyframes-pulse:          pulse 2s var(--ease-in-out) infinite;
+  --keyframes-shimmer:        shimmer 2s var(--ease-in-out) infinite;
+  --keyframes-float:          float 3s var(--ease-in-out) infinite;
+  --keyframes-rotate-slow:    rotateSlow 20s var(--ease-linear) infinite;
 }
 
 html {

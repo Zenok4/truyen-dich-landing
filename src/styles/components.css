@@ -391,6 +391,91 @@
 .project-updated { color: var(--color-text-muted); }
 .project-rating { color: var(--color-warning); font-weight: var(--weight-semibold); }
 
+/* ============================================
+   SKELETON LOADING — Project Grid
+   ============================================ */
+/* While loading, real cards stay out of the flow and skeletons fill the grid */
+.projects-grid[data-loading="true"] .project-card:not(.project-card--skeleton) {
+  display: none;
+}
+
+/* Skeletons only exist in the loading state (design demo toggles the attribute) */
+.projects-grid:not([data-loading="true"]) .project-card--skeleton {
+  display: none;
+}
+
+.project-card--skeleton {
+  background: var(--gradient-card);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* Shimmer sweep driven by the --keyframes-shimmer token (2s linear-ish infinite) */
+.skeleton-shimmer {
+  background-image: linear-gradient(
+    90deg,
+    var(--color-bg-tertiary) 25%,
+    var(--color-bg-elevated) 37%,
+    var(--color-bg-tertiary) 63%
+  );
+  background-size: 200% 100%;
+  animation: var(--keyframes-shimmer);
+  border-radius: var(--radius-sm);
+}
+
+/* Cover placeholder */
+.project-cover--skeleton { background: var(--color-bg-tertiary); }
+.skeleton-cover { position: absolute; inset: 0; border-radius: 0; }
+
+/* Meta pills: reuse .project-meta layout, keep the real card's rhythm */
+.skeleton-pill {
+  flex-shrink: 0;
+  height: 22px;
+  border-radius: var(--radius-full);
+}
+.skeleton-pill--type { width: 84px; }
+.skeleton-pill--chapter { width: 112px; }
+
+/* Text blocks: title + two-line description, matching .project-title/.project-desc */
+.skeleton-title {
+  height: 28px;
+  width: 82%;
+  margin-bottom: var(--space-2);
+}
+.skeleton-text {
+  height: 14px;
+  width: 100%;
+  margin-bottom: var(--space-2);
+}
+.skeleton-text--short { width: 72%; }
+
+/* Tag chips: mirror .project-tags spacing and .project-tags span shape */
+.skeleton-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+.skeleton-tag {
+  flex-shrink: 0;
+  height: 24px;
+  width: 88px;
+  border-radius: var(--radius-full);
+}
+.skeleton-tag:nth-child(2) { width: 104px; }
+.skeleton-tag:nth-child(3) { width: 120px; }
+
+/* Footer row: mirror .project-footer border/padding with two placeholder lines */
+.skeleton-line {
+  flex-shrink: 0;
+  height: 14px;
+  width: 112px;
+  border-radius: var(--radius-full);
+}
+.skeleton-line--rating { width: 56px; }
+
 .section-cta { text-align: center; margin-top: var(--space-10); }
 
 /* ============================================
