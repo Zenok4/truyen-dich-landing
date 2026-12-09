@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skeleton Loading — Project Grid | Nhóm Dịch Truyện</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../src/styles/tokens.css">
+  <link rel="stylesheet" href="../src/styles/globals.css">
+  <link rel="stylesheet" href="../src/styles/components.css">
+</head>
+<body style="background: var(--color-bg-primary); padding: var(--space-10);">
+  <div class="container" style="max-width: 1200px;">
+    <h1 style="margin-bottom: var(--space-2);">Skeleton Loading — Project Grid</h1>
+    <p style="color: var(--color-text-secondary); max-width: 75ch; margin-bottom: var(--space-6);">
+      Placeholder cho 4 card đầu trong danh sách dự án khi dữ liệu chưa tải xong.
+      Shimmer dùng token <code>--keyframes-shimmer</code>; nền mảng dùng
+      <code>--color-bg-tertiary</code> / <code>--color-bg-elevated</code>, viền dùng
+      <code>--color-border-subtle</code>.
+    </p>
+
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4); margin-bottom: var(--space-6);">
+      <button class="btn btn-primary" id="demo-toggle" type="button" aria-pressed="true">Xem card thật</button>
+      <p id="demo-status" role="status" aria-live="polite" style="font-size: var(--text-sm); color: var(--color-text-secondary);">
+        Đang tải: 4 skeleton
+      </p>
+    </div>
+
+    <div class="projects-grid" id="demo-grid" role="list" aria-label="Demo skeleton loading" data-loading="true" data-load-delay="900">
+      <!-- Skeleton x4 -->
+      <article class="project-card project-card--skeleton" role="listitem" aria-hidden="true">
+        <div class="project-cover project-cover--skeleton">
+          <div class="skeleton-shimmer skeleton-cover"></div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="skeleton-shimmer skeleton-pill skeleton-pill--type"></span>
+            <span class="skeleton-shimmer skeleton-pill skeleton-pill--chapter"></span>
+          </div>
+          <div class="skeleton-shimmer skeleton-title"></div>
+          <div class="skeleton-shimmer skeleton-text"></div>
+          <div class="skeleton-shimmer skeleton-text skeleton-text--short"></div>
+          <div class="skeleton-tags">
+            <span class="skeleton-shimmer skeleton-tag"></span>
+            <span class="skeleton-shimmer skeleton-tag"></span>
+            <span class="skeleton-shimmer skeleton-tag"></span>
+          </div>
+          <div class="project-footer">
+            <span class="skeleton-shimmer skeleton-line"></span>
+            <span class="skeleton-shimmer skeleton-line skeleton-line--rating"></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card project-card--skeleton" role="listitem" aria-hidden="true">
+        <div class="project-cover project-cover--skeleton">
+          <div class="skeleton-shimmer skeleton-cover"></div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="skeleton-shimmer skeleton-pill skeleton-pill--type"></span>
+            <span class="skeleton-shimmer skeleton-pill skeleton-pill--chapter"></span>
+          </div>
+          <div class="skeleton-shimmer skeleton-title"></div>
+          <div class="skeleton-shimmer skeleton-text"></div>
+          <div class="skeleton-shimmer skeleton-text skeleton-text--short"></div>
+          <div class="skeleton-tags">
+            <span class="skeleton-shimmer skeleton-tag"></span>
+            <span class="skeleton-shimmer skeleton-tag"></span>
+            <span class="skeleton-shimmer skeleton-tag"></span>
+          </div>
+          <div class="project-footer">
+            <span class="skeleton-shimmer skeleton-line"></span>
+            <span class="skeleton-shimmer skeleton-line skeleton-line--rating"></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card project-card--skeleton" role="listitem" aria-hidden="true">
+        <div class="project-cover project-cover--skeleton">
+          <div class="skeleton-shimmer skeleton-cover"></div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="skeleton-shimmer skeleton-pill skeleton-pill--type"></span>
+            <span class="skeleton-shimmer skeleton-pill skeleton-pill--chapter"></span>
+          </div>
+          <div class="skeleton-shimmer skeleton-title"></div>
+          <div class="skeleton-shimmer skeleton-text"></div>
+          <div class="skeleton-shimmer skeleton-text skeleton-text--short"></div>
+          <div class="skeleton-tags">
+            <span class="skeleton-shimmer skeleton-tag"></span>
+            <span class="skeleton-shimmer skeleton-tag"></span>
+            <span class="skeleton-shimmer skeleton-tag"></span>
+          </div>
+          <div class="project-footer">
+            <span class="skeleton-shimmer skeleton-line"></span>
+            <span class="skeleton-shimmer skeleton-line skeleton-line--rating"></span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card project-card--skeleton" role="listitem" aria-hidden="true">
+        <div class="project-cover project-cover--skeleton">
+          <div class="skeleton-shimmer skeleton-cover"></div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="skeleton-shimmer skeleton-pill skeleton-pill--type"></span>
+            <span class="skeleton-shimmer skeleton-pill skeleton-pill--chapter"></span>
+          </div>
+          <div class="skeleton-shimmer skeleton-title"></div>
+          <div class="skeleton-shimmer skeleton-text"></div>
+          <div class="skeleton-shimmer skeleton-text skeleton-text--short"></div>
+          <div class="skeleton-tags">
+            <span class="skeleton-shimmer skeleton-tag"></span>
+            <span class="skeleton-shimmer skeleton-tag"></span>
+            <span class="skeleton-shimmer skeleton-tag"></span>
+          </div>
+          <div class="project-footer">
+            <span class="skeleton-shimmer skeleton-line"></span>
+            <span class="skeleton-shimmer skeleton-line skeleton-line--rating"></span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card thật (giống src/index.html, không dùng data-reveal vì trang này không nạp main.js) -->
+      <article class="project-card" role="listitem" data-type="manga">
+        <div class="project-cover">
+          <div class="cover-placeholder" style="background: linear-gradient(135deg, #d946ef, #a21caf)"></div>
+          <span class="project-badge">Đang dịch</span>
+          <div class="project-overlay">
+            <a href="#" class="btn btn-primary btn-sm">Đọc ngay</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-type">Manga</span>
+            <span class="project-chapter">Ch. 278/278</span>
+          </div>
+          <h3 class="project-title">Tokyo Revengers</h3>
+          <p class="project-desc">Hành trình quay ngược thời gian của Takemichi để cứu Hinata và thay đổi vận mệnh Toman.</p>
+          <div class="project-tags">
+            <span>Hành động</span>
+            <span>Găngster</span>
+            <span>Du hành thời gian</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-updated">Cập nhật 2 ngày trước</span>
+            <span class="project-rating" aria-label="Đánh giá 4.9/5">★ 4.9</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" role="listitem" data-type="novel">
+        <div class="project-cover">
+          <div class="cover-placeholder" style="background: linear-gradient(135deg, #3b82f6, #06b6d4)"></div>
+          <span class="project-badge">Đang dịch</span>
+          <div class="project-overlay">
+            <a href="#" class="btn btn-primary btn-sm">Đọc ngay</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-type">Light Novel</span>
+            <span class="project-chapter">Vol. 28</span>
+          </div>
+          <h3 class="project-title">Re:Zero - Starting Life in Another World</h3>
+          <p class="project-desc">Subaru Natsuki bị triệu hồi sang thế giới khác với khả năng "Return by Death".</p>
+          <div class="project-tags">
+            <span>Fantasy</span>
+            <span>Isekai</span>
+            <span>Drama</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-updated">Cập nhật 1 tuần trước</span>
+            <span class="project-rating" aria-label="Đánh giá 4.8/5">★ 4.8</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" role="listitem" data-type="webtoon">
+        <div class="project-cover">
+          <div class="cover-placeholder" style="background: linear-gradient(135deg, #f59e0b, #ef4444)"></div>
+          <span class="project-badge badge-complete">Hoàn thành</span>
+          <div class="project-overlay">
+            <a href="#" class="btn btn-primary btn-sm">Đọc từ đầu</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-type">Webtoon</span>
+            <span class="project-chapter">179 chương</span>
+          </div>
+          <h3 class="project-title">Solo Leveling</h3>
+          <p class="project-desc">Sung Jin-Woo từ hunter yếu nhất trở thành Monarch of Shadows.</p>
+          <div class="project-tags">
+            <span>Action</span>
+            <span>System</span>
+            <span>Dungeon</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-updated">Hoàn thành 3 tháng trước</span>
+            <span class="project-rating" aria-label="Đánh giá 4.9/5">★ 4.9</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" role="listitem" data-type="manhwa">
+        <div class="project-cover">
+          <div class="cover-placeholder" style="background: linear-gradient(135deg, #22c55e, #06b6d4)"></div>
+          <span class="project-badge">Đang dịch</span>
+          <div class="project-overlay">
+            <a href="#" class="btn btn-primary btn-sm">Đọc ngay</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-type">Manhwa</span>
+            <span class="project-chapter">Ch. 156</span>
+          </div>
+          <h3 class="project-title">Omniscient Reader's Viewpoint</h3>
+          <p class="project-desc">Kim Dokja là người duy nhất biết kết thúc của "Three Ways to Survive in a Ruined World".</p>
+          <div class="project-tags">
+            <span>Fantasy</span>
+            <span>Apocalypse</span>
+            <span>Meta</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-updated">Cập nhật 5 ngày trước</span>
+            <span class="project-rating" aria-label="Đánh giá 4.7/5">★ 4.7</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <section style="margin-top: var(--space-16);">
+      <h2 style="font-size: var(--text-xl); margin-bottom: var(--space-3);">Cách hoạt động</h2>
+      <ul style="color: var(--color-text-secondary); font-size: var(--text-sm); line-height: var(--leading-relaxed); padding-left: var(--space-6); display: grid; gap: var(--space-2);">
+        <li><code>src/index.html</code> render 4 skeleton + 4 card thật; <code>[data-loading="true"]</code> ẩn card thật và chỉ hiện skeleton.</li>
+        <li><code>src/scripts/main.js</code> sau 900ms (<code>data-load-delay</code>) xóa skeleton, bỏ <code>data-loading</code>/<code>aria-busy</code> và thêm <code>is-visible</code> để card thật fade-in theo <code>data-delay</code>.</li>
+        <li>Skeleton có <code>aria-hidden="true"</code>; grid dùng <code>aria-busy="true"</code> cho screen reader.</li>
+        <li>Trang design này không nạp <code>main.js</code> nên trạng thái giữ nguyên cho đến khi bấm nút.</li>
+      </ul>
+    </section>
+  </div>
+
+  <script>
+    (() => {
+      const grid = document.getElementById('demo-grid');
+      const toggle = document.getElementById('demo-toggle');
+      const status = document.getElementById('demo-status');
+
+      toggle.addEventListener('click', () => {
+        const loading = grid.dataset.loading !== 'true';
+        grid.dataset.loading = loading ? 'true' : 'false';
+        toggle.textContent = loading ? 'Xem card thật' : 'Bật lại skeleton';
+        toggle.setAttribute('aria-pressed', String(loading));
+        status.textContent = loading ? 'Đang tải: 4 skeleton' : 'Đã tải: 4 dự án';
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -171,7 +171,7 @@
   // PROJECT FILTER TABS
   // ============================================
   const filterTabs = $$('.filter-tab');
-  const projectCards = $$('.project-card');
+  const projectCards = $$('.project-card:not(.project-card--skeleton)');
   if (filterTabs.length && projectCards.length) {
     filterTabs.forEach(tab => {
       tab.addEventListener('click', () => {
@@ -194,6 +194,30 @@
         });
       });
     });
+  }
+
+  // ============================================
+  // PROJECT GRID SKELETON LOADING
+  // ============================================
+  const projectsGrid = $('.projects-grid');
+  if (projectsGrid && projectsGrid.dataset.loading === 'true') {
+    const skeletonCards = $$('.project-card--skeleton', projectsGrid);
+    const realCards = $$('.project-card:not(.project-card--skeleton)', projectsGrid);
+
+    if (skeletonCards.length) {
+      const loadDelay = parseInt(projectsGrid.dataset.loadDelay || '900', 10);
+
+      window.setTimeout(() => {
+        skeletonCards.forEach(card => card.remove());
+        projectsGrid.removeAttribute('data-loading');
+        projectsGrid.removeAttribute('aria-busy');
+
+        realCards.forEach(card => {
+          const delay = parseInt(card.dataset.delay || '0', 10);
+          window.setTimeout(() => card.classList.add('is-visible'), delay);
+        });
+      }, loadDelay);
+    }
   }
 
   // ============================================
