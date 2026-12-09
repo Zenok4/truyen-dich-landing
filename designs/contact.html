@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Design Review — Nhóm Dịch Truyện</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../src/styles/tokens.css">
+  <link rel="stylesheet" href="../src/styles/globals.css">
+  <link rel="stylesheet" href="../src/styles/components.css">
+</head>
+<body style="background: var(--color-bg-primary); padding: var(--space-10);">
+  <div class="container" style="max-width: 1000px;">
+    <h1 style="margin-bottom: var(--space-8);">Contact Section</h1>
+
+    <div class="contact-grid" style="grid-template-columns: 1fr 1fr; gap: var(--space-10); align-items: start;">
+      <div class="contact-info" data-reveal="slide-up">
+        <header class="section-header" style="text-align: left;">
+          <p class="section-badge">Liên hệ & Tuyển dụng</p>
+          <h2 class="section-title">Cùng nhau xây dựng</h2>
+          <p class="section-subtitle">Muốn tham gia team? Có ý kiến đóng góp? Hãy liên hệ!</p>
+        </header>
+        <ul class="contact-methods">
+          <li data-reveal="fade-in" data-delay="100">
+            <span class="contact-icon" aria-hidden="true">💬</span>
+            <div>
+              <h4>Discord Community</h4>
+              <p>Nơi trao đổi, cập nhật nhanh nhất, tuyển thành viên</p>
+              <a href="#" class="contact-link">Tham gia Discord →</a>
+            </div>
+          </li>
+          <li data-reveal="fade-in" data-delay="200">
+            <span class="contact-icon" aria-hidden="true">🐦</span>
+            <div>
+              <h4>Twitter / X</h4>
+              <p>Thông báo release, fanart, behind-the-scenes</p>
+              <a href="#" class="contact-link">Follow @NhomDichTruyen →</a>
+            </div>
+          </li>
+          <li data-reveal="fade-in" data-delay="300">
+            <span class="contact-icon" aria-hidden="true">📧</span>
+            <div>
+              <h4>Email</h4>
+              <p>Liên hệ hợp tác, báo lỗi, góp ý</p>
+              <a href="mailto:contact@nhomdichtruyen.com" class="contact-link">contact@nhomdichtruyen.com</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <form class="contact-form" data-reveal="slide-up" data-delay="200" action="#" method="POST">
+        <div class="form-group">
+          <label for="name">Họ tên <span class="required" aria-hidden="true">*</span></label>
+          <input type="text" id="name" name="name" required autocomplete="name" placeholder="Nguyễn Văn An">
+        </div>
+        <div class="form-group">
+          <label for="email">Email <span class="required" aria-hidden="true">*</span></label>
+          <input type="email" id="email" name="email" required autocomplete="email" placeholder="an.nguyen@email.com">
+        </div>
+        <div class="form-group">
+          <label for="role">Vai trò mong muốn</label>
+          <select id="role" name="role">
+            <option value="">Chọn vai trò...</option>
+            <option value="translator">Translator (Dịch giả)</option>
+            <option value="editor">Editor (Chỉnh sửa)</option>
+            <option value="proofreader">Proofreader (Kiểm đối)</option>
+            <option value="typesetter">Typesetter (Ghép chữ)</option>
+            <option value="raw-provider">Raw Provider</option>
+            <option value="other">Khác / Chỉ muốn góp ý</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Nội dung <span class="required" aria-hidden="true">*</span></label>
+          <textarea id="message" name="message" rows="5" required placeholder="Tự giới thiệu, kinh nghiệm, lý do muốn tham gia..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Gửi thông tin</button>
+        <p class="form-note">Cam kết không chia sẻ thông tin cá nhân. Chỉ dùng để liên hệ tuyển dụng.</p>
+      </form>
+    </div>
+  </div>
+
+  <script type="module" src="../src/scripts/main.js"></script>
+</body>
+</html>

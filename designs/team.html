@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Team Design Review — Nhóm Dịch Truyện</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../src/styles/tokens.css">
+  <link rel="stylesheet" href="../src/styles/globals.css">
+  <link rel="stylesheet" href="../src/styles/components.css">
+</head>
+<body style="background: var(--color-bg-primary); padding: var(--space-10);">
+  <div class="container" style="max-width: 1200px;">
+    <h1 style="margin-bottom: var(--space-8);">Team Member Cards</h1>
+
+    <div class="team-grid" role="list" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));">
+      <article class="team-card" role="listitem" data-reveal="slide-up">
+        <div class="team-avatar">
+          <div class="avatar-placeholder" style="background: var(--gradient-brand)"></div>
+          <span class="role-badge">Leader</span>
+        </div>
+        <div class="team-info">
+          <h3>Kaito</h3>
+          <p class="team-role">Project Leader / Translator</p>
+          <p class="team-bio">10 năm kinh nghiệm dịch thuật. Chuyên manga shounen, seinen. Quản trị dự án & QC.</p>
+          <div class="team-social">
+            <a href="#" aria-label="GitHub">🐙</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+            <a href="#" aria-label="Discord">💬</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="team-card" role="listitem" data-reveal="slide-up" data-delay="100">
+        <div class="team-avatar">
+          <div class="avatar-placeholder" style="background: linear-gradient(135deg, #3b82f6, #06b6d4)"></div>
+          <span class="role-badge">TL</span>
+        </div>
+        <div class="team-info">
+          <h3>Yuki</h3>
+          <p class="team-role">Lead Translator (Novel)</p>
+          <p class="team-bio">Chuyên light novel, web novel. Nắm vững thuật ngữ fantasy, isekai, xianxia.</p>
+          <div class="team-social">
+            <a href="#" aria-label="GitHub">🐙</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="team-card" role="listitem" data-reveal="slide-up" data-delay="200">
+        <div class="team-avatar">
+          <div class="avatar-placeholder" style="background: linear-gradient(135deg, #f59e0b, #ef4444)"></div>
+          <span class="role-badge">ED</span>
+        </div>
+        <div class="team-info">
+          <h3>Ren</h3>
+          <p class="team-role">Editor / Proofreader</p>
+          <p class="team-bio">Chỉnh sửa văn phong, kiểm tra ngữ pháp, đảm bảo dòng chảy tự nhiên tiếng Việt.</p>
+          <div class="team-social">
+            <a href="#" aria-label="GitHub">🐙</a>
+            <a href="#" aria-label="Discord">💬</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="team-card" role="listitem" data-reveal="slide-up" data-delay="300">
+        <div class="team-avatar">
+          <div class="avatar-placeholder" style="background: linear-gradient(135deg, #22c55e, #06b6d4)"></div>
+          <span class="role-badge">TS</span>
+        </div>
+        <div class="team-info">
+          <h3>Sakura</h3>
+          <p class="team-role">Typesetter / Cleaner</p>
+          <p class="team-bio">Làm sạch raw, ghép chữ, thiết kế font phù hợp từng thể loại. Chuyên manga, webtoon.</p>
+          <div class="team-social">
+            <a href="#" aria-label="GitHub">🐙</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+            <a href="#" aria-label="Discord">💬</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <script type="module" src="../src/scripts/main.js"></script>
+</body>
+</html>
