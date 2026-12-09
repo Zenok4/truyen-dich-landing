@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nhóm dịch truyện — Chia sẻ tình yêu truyện, manga, novel">
+  <title>Nhóm Dịch Truyện | Trang chủ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles/tokens.css">
+  <link rel="stylesheet" href="src/styles/globals.css">
+  <link rel="stylesheet" href="src/styles/components.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Bỏ qua đến nội dung chính</a>
+
+  <header class="header" role="banner">
+    <div class="container header-inner">
+      <a href="/" class="logo" aria-label="Nhóm Dịch Truyện - Trang chủ">
+        <svg class="logo-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="url(#brand-gradient)"/>
+          <path d="M8 16L14 22L24 10" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="logo-text">Nhóm Dịch</span>
+      </a>
+
+      <nav class="nav" role="navigation" aria-label="Điều hướng chính">
+        <ul class="nav-list">
+          <li><a href="#projects" class="nav-link">Dự án</a></li>
+          <li><a href="#team" class="nav-link">Thành viên</a></li>
+          <li><a href="#about" class="nav-link">Về chúng tôi</a></li>
+          <li><a href="#contact" class="nav-link">Liên hệ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary">Tham gia ngay</a>
+      </div>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Mở menu">
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" role="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-gradient" style="background: var(--gradient-hero)"></div>
+        <div class="hero-particles" id="hero-particles"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-text" data-reveal="slide-up">
+          <p class="hero-badge" data-reveal="fade-in" data-delay="100">🌸 Mới ra mắt v2.0</p>
+          <h1 id="hero-title" class="hero-title" data-reveal="slide-up" data-delay="200">
+            Dịch thuật <span class="text-gradient">cảm xúc</span>, không chỉ từ ngữ
+          </h1>
+          <p class="hero-subtitle" data-reveal="slide-up" data-delay="300">
+            Chúng tôi là nhóm dịch truyện phi lợi nhuận, mang đến những bộ manga, light novel,
+            webtoon hay nhất đến gần bạn hơn — với chất lượng bản địa hóa chu đáo, tâm huyết.
+          </p>
+          <div class="hero-cta" data-reveal="scale-in" data-delay="400">
+            <a href="#projects" class="btn btn-primary btn-lg">
+              <span>Khám phá dự án</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="#team" class="btn btn-secondary btn-lg">Gặp gỡ team</a>
+          </div>
+          <div class="hero-stats" data-reveal="fade-in" data-delay="500">
+            <div class="stat">
+              <span class="stat-value" data-count="47">0</span>
+              <span class="stat-label">Dự án hoàn thành</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value" data-count="12">0</span>
+              <span class="stat-label">Thành viên cốt cán</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value" data-count="2800">0</span>
+              <span class="stat-label">Chương đã dịch</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value" data-count="4.9">0</span>
+              <span class="stat-label">Đánh giá trung bình</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-reveal="slide-up" data-delay="300" aria-hidden="true">
+          <div class="hero-card-stack">
+            <article class="hero-card card-1" style="--card-rotate: -5deg;">
+              <div class="card-thumb" style="background: var(--gradient-brand)"></div>
+              <div class="card-info">
+                <span class="card-tag">Manga</span>
+                <h3>Tokyo Revengers</h3>
+                <p>Đang dịch · Ch. 278</p>
+              </div>
+            </article>
+            <article class="hero-card card-2" style="--card-rotate: 0deg;">
+              <div class="card-thumb" style="background: linear-gradient(135deg, #3b82f6, #06b6d4)"></div>
+              <div class="card-info">
+                <span class="card-tag">Novel</span>
+                <h3>Re:Zero</h3>
+                <p>Đang dịch · Vol. 28</p>
+              </div>
+            </article>
+            <article class="hero-card card-3" style="--card-rotate: 5deg;">
+              <div class="card-thumb" style="background: linear-gradient(135deg, #f59e0b, #ef4444)"></div>
+              <div class="card-info">
+                <span class="card-tag">Webtoon</span>
+                <h3>Solo Leveling</h3>
+                <p>Hoàn thành · 179 ch</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll-indicator" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="scroll-arrow">
+          <path d="M12 5v14M19 12l-7 7-7-7"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-header" data-reveal="slide-up">
+          <p class="section-badge">Dự án nổi bật</p>
+          <h2 id="projects-title" class="section-title">Truyện đang theo dõi</h2>
+          <p class="section-subtitle">Chọn thể loại bạn yêu thích, khám phá những bản dịch chất lượng</p>
+        </header>
+
+        <div class="filter-tabs" role="tablist" aria-label="Lọc theo thể loại" data-reveal="fade-in">
+          <button class="filter-tab active" role="tab" aria-selected="true" data-filter="all">Tất cả</button>
+          <button class="filter-tab" role="tab" aria-selected="false" data-filter="manga">Manga</button>
+          <button class="filter-tab" role="tab" aria-selected="false" data-filter="novel">Light Novel</button>
+          <button class="filter-tab" role="tab" aria-selected="false" data-filter="webtoon">Webtoon</button>
+          <button class="filter-tab" role="tab" aria-selected="false" data-filter="manhwa">Manhwa</button>
+        </div>
+
+        <div class="projects-grid" role="list" aria-label="Danh sách dự án">
+          <article class="project-card" role="listitem" data-type="manga" data-reveal="slide-up">
+            <div class="project-cover">
+              <div class="cover-placeholder" style="background: linear-gradient(135deg, #d946ef, #a21caf)"></div>
+              <span class="project-badge">Đang dịch</span>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-primary btn-sm">Đọc ngay</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-type">Manga</span>
+                <span class="project-chapter">Ch. 278/278</span>
+              </div>
+              <h3 class="project-title">Tokyo Revengers</h3>
+              <p class="project-desc">Hành trình quay ngược thời gian của Takemichi để cứu Hinata và thay đổi vận mệnh Toman.</p>
+              <div class="project-tags">
+                <span>Hành động</span>
+                <span>Găngster</span>
+                <span>Du hành thời gian</span>
+              </div>
+              <div class="project-footer">
+                <span class="project-updated">Cập nhật 2 ngày trước</span>
+                <span class="project-rating" aria-label="Đánh giá 4.9/5">★ 4.9</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" role="listitem" data-type="novel" data-reveal="slide-up" data-delay="100">
+            <div class="project-cover">
+              <div class="cover-placeholder" style="background: linear-gradient(135deg, #3b82f6, #06b6d4)"></div>
+              <span class="project-badge">Đang dịch</span>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-primary btn-sm">Đọc ngay</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-type">Light Novel</span>
+                <span class="project-chapter">Vol. 28</span>
+              </div>
+              <h3 class="project-title">Re:Zero - Starting Life in Another World</h3>
+              <p class="project-desc">Subaru Natsuki bị triệu hồi sang thế giới khác với khả năng "Return by Death".</p>
+              <div class="project-tags">
+                <span>Fantasy</span>
+                <span>Isekai</span>
+                <span>Drama</span>
+              </div>
+              <div class="project-footer">
+                <span class="project-updated">Cập nhật 1 tuần trước</span>
+                <span class="project-rating" aria-label="Đánh giá 4.8/5">★ 4.8</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" role="listitem" data-type="webtoon" data-reveal="slide-up" data-delay="200">
+            <div class="project-cover">
+              <div class="cover-placeholder" style="background: linear-gradient(135deg, #f59e0b, #ef4444)"></div>
+              <span class="project-badge badge-complete">Hoàn thành</span>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-primary btn-sm">Đọc từ đầu</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-type">Webtoon</span>
+                <span class="project-chapter">179 chương</span>
+              </div>
+              <h3 class="project-title">Solo Leveling</h3>
+              <p class="project-desc">Sung Jin-Woo từ hunter yếu nhất trở thành Monarch of Shadows.</p>
+              <div class="project-tags">
+                <span>Action</span>
+                <span>System</span>
+                <span>Dungeon</span>
+              </div>
+              <div class="project-footer">
+                <span class="project-updated">Hoàn thành 3 tháng trước</span>
+                <span class="project-rating" aria-label="Đánh giá 4.9/5">★ 4.9</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card" role="listitem" data-type="manhwa" data-reveal="slide-up" data-delay="300">
+            <div class="project-cover">
+              <div class="cover-placeholder" style="background: linear-gradient(135deg, #22c55e, #06b6d4)"></div>
+              <span class="project-badge">Đang dịch</span>
+              <div class="project-overlay">
+                <a href="#" class="btn btn-primary btn-sm">Đọc ngay</a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-type">Manhwa</span>
+                <span class="project-chapter">Ch. 156</span>
+              </div>
+              <h3 class="project-title">Omniscient Reader's Viewpoint</h3>
+              <p class="project-desc">Kim Dokja là người duy nhất biết kết thúc của "Three Ways to Survive in a Ruined World".</p>
+              <div class="project-tags">
+                <span>Fantasy</span>
+                <span>Apocalypse</span>
+                <span>Meta</span>
+              </div>
+              <div class="project-footer">
+                <span class="project-updated">Cập nhật 5 ngày trước</span>
+                <span class="project-rating" aria-label="Đánh giá 4.7/5">★ 4.7</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="section-cta" data-reveal="fade-in">
+          <a href="#" class="btn btn-outline btn-lg">Xem tất cả dự án</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="section team" aria-labelledby="team-title">
+      <div class="container">
+        <header class="section-header" data-reveal="slide-up">
+          <p class="section-badge">Nhóm cốt cán</p>
+          <h2 id="team-title" class="section-title">Những người gieo mầm</h2>
+          <p class="section-subtitle">Tâm huyết, chuyên nghiệp, luôn lắng nghe độc giả</p>
+        </header>
+
+        <div class="team-grid" role="list">
+          <article class="team-card" role="listitem" data-reveal="slide-up">
+            <div class="team-avatar">
+              <div class="avatar-placeholder" style="background: var(--gradient-brand)"></div>
+              <span class="role-badge">Leader</span>
+            </div>
+            <div class="team-info">
+              <h3>Kaito</h3>
+              <p class="team-role">Project Leader / Translator</p>
+              <p class="team-bio">10 năm kinh nghiệm dịch thuật. Chuyên manga shounen, seinen. Quản trị dự án & QC.</p>
+              <div class="team-social">
+                <a href="#" aria-label="GitHub">🐙</a>
+                <a href="#" aria-label="Twitter">🐦</a>
+                <a href="#" aria-label="Discord">💬</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-card" role="listitem" data-reveal="slide-up" data-delay="100">
+            <div class="team-avatar">
+              <div class="avatar-placeholder" style="background: linear-gradient(135deg, #3b82f6, #06b6d4)"></div>
+              <span class="role-badge">TL</span>
+            </div>
+            <div class="team-info">
+              <h3>Yuki</h3>
+              <p class="team-role">Lead Translator (Novel)</p>
+              <p class="team-bio">Chuyên light novel, web novel. Nắm vững thuật ngữ fantasy, isekai, xianxia.</p>
+              <div class="team-social">
+                <a href="#" aria-label="GitHub">🐙</a>
+                <a href="#" aria-label="Twitter">🐦</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-card" role="listitem" data-reveal="slide-up" data-delay="200">
+            <div class="team-avatar">
+              <div class="avatar-placeholder" style="background: linear-gradient(135deg, #f59e0b, #ef4444)"></div>
+              <span class="role-badge">ED</span>
+            </div>
+            <div class="team-info">
+              <h3>Ren</h3>
+              <p class="team-role">Editor / Proofreader</p>
+              <p class="team-bio">Chỉnh sửa văn phong, kiểm tra ngữ pháp, đảm bảo dòng chảy tự nhiên tiếng Việt.</p>
+              <div class="team-social">
+                <a href="#" aria-label="GitHub">🐙</a>
+                <a href="#" aria-label="Discord">💬</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="team-card" role="listitem" data-reveal="slide-up" data-delay="300">
+            <div class="team-avatar">
+              <div class="avatar-placeholder" style="background: linear-gradient(135deg, #22c55e, #06b6d4)"></div>
+              <span class="role-badge">TS</span>
+            </div>
+            <div class="team-info">
+              <h3>Sakura</h3>
+              <p class="team-role">Typesetter / Cleaner</p>
+              <p class="team-bio">Làm sạch raw, ghép chữ, thiết kế font phù hợp từng thể loại. Chuyên manga, webtoon.</p>
+              <div class="team-social">
+                <a href="#" aria-label="GitHub">🐙</a>
+                <a href="#" aria-label="Twitter">🐦</a>
+                <a href="#" aria-label="Discord">💬</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-content" data-reveal="slide-up">
+            <header class="section-header">
+              <p class="section-badge">Về chúng tôi</p>
+              <h2 id="about-title" class="section-title">Tại sao chọn Nhóm Dịch Truyện?</h2>
+            </header>
+            <p class="about-lead">
+              Chúng tôi không chỉ dịch từ ngữ — chúng tôi dịch <strong>cảm xúc</strong>, <strong>văn hóa</strong> và <strong>ý định của tác giả</strong>.
+            </p>
+            <ul class="about-features">
+              <li data-reveal="fade-in" data-delay="100">
+                <span class="feature-icon" aria-hidden="true">✦</span>
+                <div>
+                  <h4>Chất lượng bản địa hóa</h4>
+                  <p>Giữ nguyên tính cách nhân vật,梗 (meme), văn hóa Nhật; chú thích khi cần thiết.</p>
+                </div>
+              </li>
+              <li data-reveal="fade-in" data-delay="200">
+                <span class="feature-icon" aria-hidden="true">✦</span>
+                <div>
+                  <h4>Quy trình 3 lớp QC</h4>
+                  <p>Translator → Editor → Proofreader → Typesetter. Mỗi chương trải qua 4 đôi mắt.</p>
+                </div>
+              </li>
+              <li data-reveal="fade-in" data-delay="300">
+                <span class="feature-icon" aria-hidden="true">✦</span>
+                <div>
+                  <h4>Phi lợi nhuận, minh bạch</h4>
+                  <p>Không quảng cáo 침 nhập, không paywall. Ủng hộ tác giả bằng cách mua bản chính.</p>
+                </div>
+              </li>
+              <li data-reveal="fade-in" data-delay="400">
+                <span class="feature-icon" aria-hidden="true">✦</span>
+                <div>
+                  <h4>Cộng đồng nhiệt huyết</h4>
+                  <p>Discord sôi động, fanart contest, event đọc cùng nhau, tuyển thành viên định kỳ.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="about-visual" data-reveal="slide-up" data-delay="200" aria-hidden="true">
+            <div class="process-flow">
+              <div class="process-step">
+                <span class="step-number">01</span>
+                <h4>Raw Provider</h4>
+                <p>Cung cấp raw chất lượng cao</p>
+              </div>
+              <div class="process-arrow" aria-hidden="true">→</div>
+              <div class="process-step">
+                <span class="step-number">02</span>
+                <h4>Translator</h4>
+                <p>Dịch chính xác, giữ giọng văn</p>
+              </div>
+              <div class="process-arrow" aria-hidden="true">→</div>
+              <div class="process-step">
+                <span class="step-number">03</span>
+                <h4>Editor</h4>
+                <p>Chỉnh sửa văn phong,术语统一</p>
+              </div>
+              <div class="process-arrow" aria-hidden="true">→</div>
+              <div class="process-step">
+                <span class="step-number">04</span>
+                <h4>Proofreader</h4>
+                <p>Kiểm tra lỗi chính tả, ngữ pháp</p>
+              </div>
+              <div class="process-arrow" aria-hidden="true">→</div>
+              <div class="process-step">
+                <span class="step-number">05</span>
+                <h4>Typesetter</h4>
+                <p>Ghép chữ, font, layout đẹp mắt</p>
+              </div>
+              <div class="process-arrow" aria-hidden="true">→</div>
+              <div class="process-step">
+                <span class="step-number">06</span>
+                <h4>Release</h4>
+                <p>Xuất bản, thông báo cộng đồng</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info" data-reveal="slide-up">
+            <header class="section-header">
+              <p class="section-badge">Liên hệ & Tuyển dụng</p>
+              <h2 id="contact-title" class="section-title">Cùng nhau xây dựng</h2>
+              <p class="section-subtitle">Muốn tham gia team? Có ý kiến đóng góp? Hãy liên hệ!</p>
+            </header>
+            <ul class="contact-methods">
+              <li data-reveal="fade-in" data-delay="100">
+                <span class="contact-icon" aria-hidden="true">💬</span>
+                <div>
+                  <h4>Discord Community</h4>
+                  <p>Nơi trao đổi, cập nhật nhanh nhất, tuyển thành viên</p>
+                  <a href="#" class="contact-link">Tham gia Discord →</a>
+                </div>
+              </li>
+              <li data-reveal="fade-in" data-delay="200">
+                <span class="contact-icon" aria-hidden="true">🐦</span>
+                <div>
+                  <h4>Twitter / X</h4>
+                  <p>Thông báo release, fanart, behind-the-scenes</p>
+                  <a href="#" class="contact-link">Follow @NhomDichTruyen →</a>
+                </div>
+              </li>
+              <li data-reveal="fade-in" data-delay="300">
+                <span class="contact-icon" aria-hidden="true">📧</span>
+                <div>
+                  <h4>Email</h4>
+                  <p>Liên hệ hợp tác, báo lỗi, góp ý</p>
+                  <a href="mailto:contact@nhomdichtruyen.com" class="contact-link">contact@nhomdichtruyen.com</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <form class="contact-form" data-reveal="slide-up" data-delay="200" action="#" method="POST">
+            <div class="form-group">
+              <label for="name">Họ tên <span class="required" aria-hidden="true">*</span></label>
+              <input type="text" id="name" name="name" required autocomplete="name" placeholder="Nguyễn Văn An">
+            </div>
+            <div class="form-group">
+              <label for="email">Email <span class="required" aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" required autocomplete="email" placeholder="an.nguyen@email.com">
+            </div>
+            <div class="form-group">
+              <label for="role">Vai trò mong muốn</label>
+              <select id="role" name="role">
+                <option value="">Chọn vai trò...</option>
+                <option value="translator">Translator (Dịch giả)</option>
+                <option value="editor">Editor (Chỉnh sửa)</option>
+                <option value="proofreader">Proofreader (Kiểm đối)</option>
+                <option value="typesetter">Typesetter (Ghép chữ)</option>
+                <option value="raw-provider">Raw Provider</option>
+                <option value="other">Khác / Chỉ muốn góp ý</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Nội dung <span class="required" aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="5" required placeholder="Tự giới thiệu, kinh nghiệm, lý do muốn tham gia..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Gửi thông tin</button>
+            <p class="form-note">Cam kết không chia sẻ thông tin cá nhân. Chỉ dùng để liên hệ tuyển dụng.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo" aria-label="Nhóm Dịch Truyện - Trang chủ">
+            <svg class="logo-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect width="32" height="32" rx="8" fill="url(#brand-gradient)"/>
+              <path d="M8 16L14 22L24 10" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="logo-text">Nhóm Dịch</span>
+          </a>
+          <p>Dịch thuật cảm xúc, không chỉ từ ngữ. Phi lợi nhuận, vì cộng đồng người đọc truyện.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Discord">💬</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+            <a href="#" aria-label="GitHub">🐙</a>
+            <a href="#" aria-label="Email">📧</a>
+          </div>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <div class="footer-nav-col">
+            <h4>Dự án</h4>
+            <ul>
+              <li><a href="#projects">Tất cả dự án</a></li>
+              <li><a href="#">Manga</a></li>
+              <li><a href="#">Light Novel</a></li>
+              <li><a href="#">Webtoon</a></li>
+              <li><a href="#">Manhwa</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav-col">
+            <h4>Cộng đồng</h4>
+            <ul>
+              <li><a href="#">Discord</a></li>
+              <li><a href="#">Twitter</a></li>
+              <li><a href="#">Fanart</a></li>
+              <li><a href="#">Event</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav-col">
+            <h4>Về chúng tôi</h4>
+            <ul>
+              <li><a href="#team">Thành viên</a></li>
+              <li><a href="#about">Quy trình</a></li>
+              <li><a href="#contact">Tuyển dụng</a></li>
+              <li><a href="#">Quy định</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Nhóm Dịch Truyện. Phi lợi nhuận. <a href="#">Ủng hộ tác giả bản chính</a></p>
+        <p>Built with ❤️ by the team. Deployed on Vercel.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="src/scripts/main.js"></script>
+</body>
+</html>

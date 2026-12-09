@@ -1,0 +1,59 @@
+name: "🐛 Bug Report"
+description: "Báo lỗi giao diện/chức năng"
+title: "[Bug] "
+labels: ["bug", "landing-page"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: "Mô tả lỗi"
+      placeholder: "Cụ thể lỗi gì, ở trang/component nào..."
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: "Cách tái hiện"
+      placeholder: |
+        1. Mở trang ...
+        2. Cuộn đến ...
+        3. Nhấn ...
+        4. Quan sát lỗi
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Hành vi mong đợi"
+      placeholder: "Se how it should work"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Hành vi thực tế"
+      placeholder: "What actually happens"
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: "Mức độ"
+      options:
+        - "Critical (broken layout, JS error, a11y blocker)"
+        - "High (visual regression, animation jank, perf drop)"
+        - "Medium (minor visual, edge case)"
+        - "Low (typo, copy, nice-to-have)"
+    validations:
+      required: true
+  - type: textarea
+    id: env
+    attributes:
+      label: "Môi trường"
+      placeholder: |
+        - OS: Windows 11
+        - Browser: Chrome 131 / Firefox 133 / Safari
+        - Viewport: 390x844 (mobile) / 1440x900 (desktop)
+        - Device: Desktop / iPhone 15 Pro / Galaxy S24
+    validations:
+      required: false

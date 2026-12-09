@@ -1,0 +1,35 @@
+name: "💻 Dev Task"
+description: "Triển khai code từ design"
+title: "[Dev] "
+labels: ["development", "landing-page"]
+body:
+  - type: textarea
+    id: linked_design
+    attributes:
+      label: "Issue design liên quan"
+      placeholder: "#123"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Khu vực code"
+      options:
+        - "HTML structure / Semantic"
+        - "CSS / Tailwind / Token"
+        - "JS / Animation (GSAP, IntersectionObserver)"
+        - "Performance / Lighthouse"
+        - "Accessibility"
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: "Tiêu chí hoàn thành"
+      placeholder: |
+        - [ ] `impeccable detect --json` → `[]`
+        - [ ] First viewport pass (mobile + desktop)
+        - [ ] Animation không bị `prefers-reduced-motion` tắt
+        - [ ] Lighthouse Performance ≥ 90
+    validations:
+      required: true

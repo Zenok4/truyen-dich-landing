@@ -1,0 +1,40 @@
+name: "🎨 Design Task"
+description: "Thiết kế/giao diện landing page"
+title: "[Design] "
+labels: ["design", "landing-page"]
+body:
+  - type: textarea
+    id: context
+    attributes:
+      label: "Bối cảnh / Mục tiêu"
+      placeholder: "Ví dụ: Hero section cần animation scroll, palette màu anime..."
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: "Phạm vi"
+      options:
+        - "Hero / Above-fold"
+        - "Components (card, button, nav)"
+        - "Animation / Motion"
+        - "Responsive / Mobile-first"
+        - "Design system / Token"
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: "Tiêu chí hoàn thành (Definition of Done)"
+      placeholder: |
+        - [ ] Mobile-first pass (390px viewport)
+        - [ ] Animation mượt 60fps, không jank
+        - [ ] Token màu/spacing tuân thủ DESIGN.md
+        - [ ] Có file HTML độc lập để review
+    validations:
+      required: true
+  - type: textarea
+    id: refs
+    attributes:
+      label: "Tham khảo / Asset"
+      placeholder: "Link Figma, Dribbble, codepen, asset ảnh/video..."

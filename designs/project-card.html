@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Card Design Review — Nhóm Dịch Truyện</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../src/styles/tokens.css">
+  <link rel="stylesheet" href="../src/styles/globals.css">
+  <link rel="stylesheet" href="../src/styles/components.css">
+</head>
+<body style="background: var(--color-bg-primary); padding: var(--space-10);">
+  <div class="container" style="max-width: 1200px;">
+    <h1 style="margin-bottom: var(--space-8);">Project Card Variants</h1>
+
+    <div class="filter-tabs" role="tablist" aria-label="Lọc theo thể loại" style="margin-bottom: var(--space-8);">
+      <button class="filter-tab active" role="tab" aria-selected="true" data-filter="all">Tất cả</button>
+      <button class="filter-tab" role="tab" aria-selected="false" data-filter="manga">Manga</button>
+      <button class="filter-tab" role="tab" aria-selected="false" data-filter="novel">Light Novel</button>
+      <button class="filter-tab" role="tab" aria-selected="false" data-filter="webtoon">Webtoon</button>
+      <button class="filter-tab" role="tab" aria-selected="false" data-filter="manhwa">Manhwa</button>
+    </div>
+
+    <div class="projects-grid" role="list" aria-label="Danh sách dự án" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+      <article class="project-card" role="listitem" data-type="manga" data-reveal="slide-up">
+        <div class="project-cover">
+          <div class="cover-placeholder" style="background: linear-gradient(135deg, #d946ef, #a21caf)"></div>
+          <span class="project-badge">Đang dịch</span>
+          <div class="project-overlay">
+            <a href="#" class="btn btn-primary btn-sm">Đọc ngay</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-type">Manga</span>
+            <span class="project-chapter">Ch. 278/278</span>
+          </div>
+          <h3 class="project-title">Tokyo Revengers</h3>
+          <p class="project-desc">Hành trình quay ngược thời gian của Takemichi để cứu Hinata và thay đổi vận mệnh Toman.</p>
+          <div class="project-tags">
+            <span>Hành động</span>
+            <span>Găngster</span>
+            <span>Du hành thời gian</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-updated">Cập nhật 2 ngày trước</span>
+            <span class="project-rating" aria-label="Đánh giá 4.9/5">★ 4.9</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" role="listitem" data-type="novel" data-reveal="slide-up" data-delay="100">
+        <div class="project-cover">
+          <div class="cover-placeholder" style="background: linear-gradient(135deg, #3b82f6, #06b6d4)"></div>
+          <span class="project-badge">Đang dịch</span>
+          <div class="project-overlay">
+            <a href="#" class="btn btn-primary btn-sm">Đọc ngay</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-type">Light Novel</span>
+            <span class="project-chapter">Vol. 28</span>
+          </div>
+          <h3 class="project-title">Re:Zero - Starting Life in Another World</h3>
+          <p class="project-desc">Subaru Natsuki bị triệu hồi sang thế giới khác với khả năng "Return by Death".</p>
+          <div class="project-tags">
+            <span>Fantasy</span>
+            <span>Isekai</span>
+            <span>Drama</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-updated">Cập nhật 1 tuần trước</span>
+            <span class="project-rating" aria-label="Đánh giá 4.8/5">★ 4.8</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" role="listitem" data-type="webtoon" data-reveal="slide-up" data-delay="200">
+        <div class="project-cover">
+          <div class="cover-placeholder" style="background: linear-gradient(135deg, #f59e0b, #ef4444)"></div>
+          <span class="project-badge badge-complete">Hoàn thành</span>
+          <div class="project-overlay">
+            <a href="#" class="btn btn-primary btn-sm">Đọc từ đầu</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-type">Webtoon</span>
+            <span class="project-chapter">179 chương</span>
+          </div>
+          <h3 class="project-title">Solo Leveling</h3>
+          <p class="project-desc">Sung Jin-Woo từ hunter yếu nhất trở thành Monarch of Shadows.</p>
+          <div class="project-tags">
+            <span>Action</span>
+            <span>System</span>
+            <span>Dungeon</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-updated">Hoàn thành 3 tháng trước</span>
+            <span class="project-rating" aria-label="Đánh giá 4.9/5">★ 4.9</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" role="listitem" data-type="manhwa" data-reveal="slide-up" data-delay="300">
+        <div class="project-cover">
+          <div class="cover-placeholder" style="background: linear-gradient(135deg, #22c55e, #06b6d4)"></div>
+          <span class="project-badge">Đang dịch</span>
+          <div class="project-overlay">
+            <a href="#" class="btn btn-primary btn-sm">Đọc ngay</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-type">Manhwa</span>
+            <span class="project-chapter">Ch. 156</span>
+          </div>
+          <h3 class="project-title">Omniscient Reader's Viewpoint</h3>
+          <p class="project-desc">Kim Dokja là người duy nhất biết kết thúc của "Three Ways to Survive in a Ruined World".</p>
+          <div class="project-tags">
+            <span>Fantasy</span>
+            <span>Apocalypse</span>
+            <span>Meta</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-updated">Cập nhật 5 ngày trước</span>
+            <span class="project-rating" aria-label="Đánh giá 4.7/5">★ 4.7</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card" role="listitem" data-type="manga" data-reveal="slide-up" data-delay="400">
+        <div class="project-cover">
+          <div class="cover-placeholder" style="background: linear-gradient(135deg, #ef4444, #d946ef)"></div>
+          <span class="project-badge">Đang dịch</span>
+          <div class="project-overlay">
+            <a href="#" class="btn btn-primary btn-sm">Đọc ngay</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-type">Manga</span>
+            <span class="project-chapter">Ch. 402</span>
+          </div>
+          <h3 class="project-title">Jujutsu Kaisen</h3>
+          <p class="project-desc">Yuji Itadori nuốt ngón tay Ryomen Sukuna và trở thành vessel của King of Curses.</p>
+          <div class="project-tags">
+            <span>Supernatural</span>
+            <span>Action</span>
+            <span>School</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-updated">Cập nhật 1 ngày trước</span>
+            <span class="project-rating" aria-label="Đánh giá 4.9/5">★ 4.9</span>
+          </div>
+        </div      </article>
+
+      <article class="project-card" role="listitem" data-type="novel" data-reveal="slide-up" data-delay="500">
+        <div class="project-cover">
+          <div class="cover-placeholder" style="background: linear-gradient(135deg, #8b5cf6, #d946ef)"></div>
+          <span class="project-badge">Đang dịch</span>
+          <div class="project-overlay">
+            <a href="#" class="btn btn-primary btn-sm">Đọc ngay</a>
+          </div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-type">Light Novel</span>
+            <span class="project-chapter">Vol. 18</span>
+          </div>
+          <h3 class="project-title">Overlord</h3>
+          <p class="project-desc">Momonga bị mắc kẹt trong game YGGDRASIL dưới hình hài Overlord Ainz Ooal Gown.</p>
+          <div class="project-tags">
+            <span>Isekai</span>
+            <span>Overpowered</span>
+            <span>Strategy</span>
+          </div>
+          <div class="project-footer">
+            <span class="project-updated">Cập nhật 3 ngày trước</span>
+            <span class="project-rating" aria-label="Đánh giá 4.8/5">★ 4.8</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <script type="module" src="../src/scripts/main.js"></script>
+</body>
+</html>
