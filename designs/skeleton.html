@@ -28,7 +28,7 @@
       </p>
     </div>
 
-    <div class="projects-grid" id="demo-grid" role="list" aria-label="Demo skeleton loading" data-loading="true" data-load-delay="900">
+    <div class="projects-grid" id="demo-grid" role="list" aria-label="Demo skeleton loading" data-loading="true" data-load-delay="900" aria-busy="true">
       <!-- Skeleton x4 -->
       <article class="project-card project-card--skeleton" role="listitem" aria-hidden="true">
         <div class="project-cover project-cover--skeleton">
@@ -256,6 +256,8 @@
       toggle.addEventListener('click', () => {
         const loading = grid.dataset.loading !== 'true';
         grid.dataset.loading = loading ? 'true' : 'false';
+        if (loading) grid.setAttribute('aria-busy', 'true');
+        else grid.removeAttribute('aria-busy');
         toggle.textContent = loading ? 'Xem card thật' : 'Bật lại skeleton';
         toggle.setAttribute('aria-pressed', String(loading));
         status.textContent = loading ? 'Đang tải: 4 skeleton' : 'Đã tải: 4 dự án';
